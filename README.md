@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Turning+Data+into+Insights;Building+AI+Solutions;Open+Source+Contributor;Aspiring+Machine+Learning+Engineer;Learning+Every+Day" alt="Typing SVG"/>
 
-### Building practical AI solutions with Machine Learning, Deep Learning and Full Stack Development.
+### Building practical AI solutions with Machine Learning, Deep Learning and Agentic AI.
 
 <p>
 <a href="https://www.linkedin.com/in/dhrupad-paitandy/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
