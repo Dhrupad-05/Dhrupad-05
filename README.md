@@ -18,7 +18,7 @@
 
 </div>
 
-## `$ whoami` &nbsp;About Me
+## 🚀 About Me
 
 ```yaml
 🔭 currently_building : AI Resume Scanner
@@ -29,7 +29,7 @@
 🏀 outside_coding     : you'll probably find me playing basketball
 ```
 
-## `$ cat focus.txt` &nbsp;Current Focus
+## 🎯 Current Focus
 
 <div align="center">
 
@@ -39,7 +39,7 @@
 
 </div>
 
-## `$ ls ./stack` &nbsp;Tech Stack
+## 💻 Tech Stack
 
 <table align="center">
 <tr><td><code>languages/</code></td><td><img src="https://img.shields.io/badge/Python-0b1224?style=for-the-badge&logo=python&logoColor=00e5ff" alt="Python"/> <img src="https://img.shields.io/badge/C++-0b1224?style=for-the-badge&logo=cplusplus&logoColor=00e5ff" alt="C++"/> <img src="https://img.shields.io/badge/Java-0b1224?style=for-the-badge&logo=openjdk&logoColor=00e5ff" alt="Java"/></td></tr>
@@ -48,7 +48,7 @@
 <tr><td><code>tools/</code></td><td><img src="https://img.shields.io/badge/Git-0b1224?style=for-the-badge&logo=git&logoColor=7c6cff" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-0b1224?style=for-the-badge&logo=github&logoColor=7c6cff" alt="GitHub"/> <img src="https://img.shields.io/badge/Docker-0b1224?style=for-the-badge&logo=docker&logoColor=7c6cff" alt="Docker"/> <img src="https://img.shields.io/badge/Linux-0b1224?style=for-the-badge&logo=linux&logoColor=7c6cff" alt="Linux"/> <img src="https://img.shields.io/badge/VS_Code-0b1224?style=for-the-badge&logo=vscodium&logoColor=7c6cff" alt="VS Code"/> <img src="https://img.shields.io/badge/Postman-0b1224?style=for-the-badge&logo=postman&logoColor=7c6cff" alt="Postman"/></td></tr>
 </table>
 
-## `$ ./projects --featured` &nbsp;Featured Projects
+## ⭐ Featured Projects
 
 <table align="center">
 <tr>
@@ -73,19 +73,19 @@
 </tr>
 </table>
 
-## `$ git remote -v` &nbsp;Open Source
+## 🌍 Open Source
 
 - GSSoC Contributor
 - Interested in AI/ML and Data Science projects
 - Always open to collaboration
 
-## `$ history | grep win` &nbsp;Hackathons & Certifications
+## 🏆 Hackathons & Certifications
 
 - 🏆 AI Resume Scanner Hackathon
 - 📜 Oracle AI Foundations
 - 📜 Oracle Generative AI
 
-## `$ htop` &nbsp;GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -98,7 +98,7 @@
 
 </div>
 
-## `$ ./snake.sh` &nbsp;Contribution Snake
+## 🐍 Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Dhrupad-05/Dhrupad-05/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake"/>
