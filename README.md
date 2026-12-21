@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-v2.svg" width="100%" alt="Dhrupad Paitandy banner"/>
+<img src="assets/banner-v3.svg" width="100%" alt="Dhrupad Paitandy banner"/>
 
 # Hi 👋, I'm Dhrupad Paitandy
 
